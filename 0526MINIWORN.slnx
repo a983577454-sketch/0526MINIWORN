@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="123A123B/123A123B.csproj" />
+  <Project Path="COFO/COFO.csproj" />
+  <Project Path="FizzBuzz/FizzBuzz.csproj" />
+  <Project Path="LifePathCalculator/LifePathCalculator.csproj" />
+  <Project Path="Progressive/Progressive.csproj" />
+  <Project Path="StringWord/StringWord.csproj" />
+</Solution>
